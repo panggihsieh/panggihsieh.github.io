@@ -11,6 +11,7 @@ export function overviewProjection(plants){
 }
 
 export function clampMapPosition(x,y){return {mapX:Math.max(0,Math.min(600,x)),mapY:Math.max(12,Math.min(387,y))};}
+export function dragMapPosition(pointer,offset){return clampMapPosition(pointer.mapX-offset.mapX,pointer.mapY-offset.mapY);}
 export function validateMapPosition(input){
  if(!Number.isFinite(input.mapX)||!Number.isFinite(input.mapY)||input.mapX<0||input.mapX>600||input.mapY<12||input.mapY>387)throw Error('標記需位於校園俯視圖範圍內。');
  if(typeof input.locationDescription!=='string'||!input.locationDescription.trim()||input.locationDescription.length>800)throw Error('請填寫位置描述，最多 800 字。');

@@ -254,4 +254,7 @@ button.bar.species-link:hover{background:#e6f4ff}.species-text{padding:4px 0;min
 
 .map-position-panel{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}.location-description{display:block;width:100%;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;background:#eaf7ef;color:#215d47}
 .map-position-panel .tools{gap:7px}.map-position-panel .tools button{padding:8px 10px;font-size:13px}
-#tree-atlas.position-editing{touch-action:none;cursor:crosshair}.map-marker.position-unlocked{r:6px;stroke:#b4600f;stroke-width:3;cursor:grab}
+#tree-atlas.position-editing{touch-action:none;user-select:none;cursor:default}.map-marker.position-unlocked{r:7px;stroke:#b4600f;stroke-width:3;cursor:grab}
+.map-drag-handle{fill:#e7a54320;stroke:#b4600f;stroke-width:2;stroke-dasharray:4 3;vector-effect:non-scaling-stroke;pointer-events:all;cursor:grab}
+.map-drag-label{fill:#824400;font-size:12px;font-weight:700;paint-order:stroke;stroke:white;stroke-width:3px;pointer-events:none}
+#tree-atlas.position-dragging,.position-dragging .map-drag-handle,.position-dragging .map-marker{cursor:grabbing}

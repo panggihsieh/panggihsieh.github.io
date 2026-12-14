@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {overviewProjection,clampMapPosition,validateMapPosition} from '../../dist/school3d/tree/map-core.js';
+import {overviewProjection,clampMapPosition,dragMapPosition,validateMapPosition} from '../../dist/school3d/tree/map-core.js';
 const plants=JSON.parse(readFileSync(new URL('../../dist/school3d/tree/plants.json',import.meta.url)));
 const project=overviewProjection(plants);
 for(const p of plants){const [x,y]=project(p);assert.ok(x>=25&&x<=575&&y>=25&&y<=375);}
@@ -12,6 +12,9 @@ assert.ok(direction(north)[0]<x&&direction(north)[1]>y,'north lower-left');
 assert.ok(direction(east)[0]<x&&direction(east)[1]<y,'east upper-left');
 assert.deepEqual(project(plants[1]),project({...plants[1]}),'stable projection independent of filter');
 assert.deepEqual(clampMapPosition(-2,900),{mapX:0,mapY:387});
+assert.deepEqual(dragMapPosition({mapX:315,mapY:205},{mapX:15,mapY:5}),{mapX:300,mapY:200},'grabbing the edge does not jump the marker');
+assert.deepEqual(dragMapPosition({mapX:415,mapY:255},{mapX:15,mapY:5}),{mapX:400,mapY:250},'preserves the grab offset while dragging');
+assert.deepEqual(dragMapPosition({mapX:-50,mapY:450},{mapX:15,mapY:5}),{mapX:0,mapY:387},'dragging stays within the image');
 assert.deepEqual(validateMapPosition({mapX:300,mapY:120,locationDescription:' 操場旁 ',latitude:99}),{mapX:300,mapY:120,locationDescription:'操場旁',locked:true});
 assert.throws(()=>validateMapPosition({mapX:NaN,mapY:20,locationDescription:'操場'}));
 assert.throws(()=>validateMapPosition({mapX:12,mapY:0,locationDescription:'操場'}));
