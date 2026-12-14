@@ -230,3 +230,28 @@ input[type=range]{min-height:44px!important;width:100%}
 @media(max-width:760px){.geometry-controls.tools{position:static;width:auto;background:#d2e9d7;padding:10px}.geometry-controls.tools button{font-size:12px;min-height:44px}}
 
 @container(max-width:650px){.geometry-controls.tools{position:static;width:auto;background:#d2e9d7;padding:10px}.geometry-controls.tools button{font-size:12px;min-height:44px}}
+
+.observation-tree{background:#e1f6ef;border:1px solid #acd9ca;border-radius:18px;padding:22px;margin-bottom:22px}
+.observation-tree h2{margin:12px 0 8px}.observation-tree p{font-size:14px;margin:0}
+.observation-meta,.observation-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.observation-step{margin:20px 0}.observation-step h2{display:flex;align-items:center;gap:10px}
+.observation-step h2>span{display:inline-grid;place-items:center;min-width:32px;height:32px;border-radius:50%;background:var(--blue);color:white;font-size:17px}
+.ai-guide{background:#eff7ff;border-left:4px solid #76b4e7;border-radius:10px;padding:16px;margin-bottom:20px}
+.ai-guide p{margin:12px 0 0;line-height:1.85}.observation-columns>section{display:flex;flex-direction:column;margin-top:0}
+.observation-columns .ai-guide{flex:1}.observation-storage{margin-top:22px}
+.observation-record dd{margin:4px 0 18px;white-space:pre-wrap;overflow-wrap:anywhere}
+.observation-record dt{font-weight:700}.observation-record summary{overflow-wrap:anywhere}
+@media(max-width:760px){.observation-meta,.observation-columns{grid-template-columns:1fr;gap:8px}.observation-tree{padding:18px}.observation-step h2{font-size:20px}}
+
+#observation-inputs{border:0;padding:0;margin:0;min-width:0}.lesson-entry{display:grid;grid-template-columns:1fr 1fr auto;gap:18px;align-items:end}
+.lesson-entry label{margin-bottom:0}.lesson-entry input{margin-bottom:0}.lesson-entry button{margin-bottom:0}
+.student-signature{font-weight:700;color:#236049}.classroom-access{margin-bottom:24px}
+@media(max-width:760px){.lesson-entry{grid-template-columns:1fr}.lesson-entry button{width:100%}}
+
+button.bar.species-link{display:grid;width:100%;padding:5px 0;border:0;background:transparent;font-weight:400;text-align:left;border-radius:6px}
+button.bar.species-link:hover{background:#e6f4ff}.species-text{padding:4px 0;min-height:36px;border:0;background:transparent;color:var(--blue);font-size:inherit;font-weight:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.pie-legend .species-text:before{content:'';width:9px;height:9px;flex-shrink:0;border-radius:50%;background:var(--color)}
+
+.map-position-panel{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}.location-description{display:block;width:100%;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;background:#eaf7ef;color:#215d47}
+.map-position-panel .tools{gap:7px}.map-position-panel .tools button{padding:8px 10px;font-size:13px}
+#tree-atlas.position-editing{touch-action:none;cursor:crosshair}.map-marker.position-unlocked{r:6px;stroke:#b4600f;stroke-width:3;cursor:grab}

@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {maskName,validateEntry,guideFor,makeObservation,restoreDraft,EMPTY_NOTES} from '../../dist/school3d/tree/observation-core.js';
+assert.equal(maskName('林小安'),'林o安');assert.equal(maskName('王明'),'王o');assert.equal(maskName('歐陽小明'),'歐oo明');assert.equal(maskName('林'),'o');
+assert.equal(validateEntry('abcd2345','林小安').lessonCode,'ABCD2345');
+assert.throws(()=>validateEntry('123456','林小安'));assert.throws(()=>validateEntry('ABCD2345',''));
+const plants=JSON.parse(readFileSync(new URL('../../dist/school3d/tree/plants.json',import.meta.url)));
+const traits=JSON.parse(readFileSync(new URL('../../dist/school3d/tree/observation-traits.json',import.meta.url))).species;
+for(const p of plants){assert.ok(traits[p.species],`Missing traits: ${p.species}`);const g=guideFor(p,traits[p.species]);assert.ok(g.appearance.length<2400);assert.ok(g.identification.includes(p.label));assert.match(g.identification,/這次沒看到/);}
+const p=plants.find(p=>p.label==='T058'),g=guideFor(p,traits[p.species]);assert.match(g.appearance,/小船/);
+const input={...EMPTY_NOTES,locationNotes:'操場邊',appearanceNotes:'像長長的小船',identificationNotes:'我還不確定',question:'<script>alert(1)</script>'};
+const row=makeObservation(p,{...input,ownerId:'forged',location:'AI 猜測位置'},g,{id:'qa-observation',date:'2026-12-14'});
+assert.equal(row.locationNotes,'操場邊');assert.equal(row.aiDraft.appearance,g.appearance);assert.equal(row.ownerId,undefined);assert.equal(row.studentName,undefined);
+assert.throws(()=>makeObservation(p,{...input,locationNotes:''},g,{id:'q',date:'2026-12-14'}));
+assert.throws(()=>makeObservation(p,{...input,appearanceNotes:'',identificationNotes:''},g,{id:'q',date:'2026-12-14'}));
+assert.throws(()=>makeObservation(p,input,g,{id:'q',date:'2026-02-31'}));
+assert.throws(()=>makeObservation(p,{...input,locationNotes:'x'.repeat(801)},g,{id:'q',date:'2026-12-14'}));
+const draft={version:1,treeId:p.id,id:'qa',date:'2026-12-14',notes:input};assert.equal(restoreDraft(JSON.stringify(draft),p.id).notes.locationNotes,input.locationNotes);
+assert.throws(()=>restoreDraft(JSON.stringify(draft),'other'));assert.throws(()=>restoreDraft('{bad',p.id));
+console.log('PASS: masked names, entry validation, all 127 trees/46 species, AI/student separation, blank position, bounds and draft recovery');

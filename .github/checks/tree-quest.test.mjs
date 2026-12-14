@@ -53,3 +53,7 @@ assert.equal(plants.filter(p=>p.sourceStockCO2e===null).length,3);
 assert.ok(plants.every(p=>Number.isFinite(p.x)&&Number.isFinite(p.z)&&Number.isFinite(p.latitude)&&Number.isFinite(p.longitude)));
 near(plants.reduce((sum,p)=>sum+(p.sourceStockCO2e??0),0),121456.56);
 console.log('PASS: 45° geometry, fixed-height angle, ground restrictions, cm/m and t/kg conversions, missing coefficients, import provenance, statistics and CSV escaping.');
+
+// Exercise notebook and map behavior through the existing Pages verification entry.
+await import('./tree-map.test.mjs');
+await import('./tree-observation.test.mjs');

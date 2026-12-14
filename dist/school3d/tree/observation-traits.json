@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "source": "school3d-site/data.json",
+  "species": {
+    "芒果/芒果樹": {
+      "leafShape": "披針形, 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：披針形, 長橢圓形；葉序：互生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212344",
+      "retrievedAt": "2026-10-28"
+    },
+    "榕樹": {
+      "leafShape": "卵形、橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、橢圓形；葉序：互生；果實：瘦果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212347",
+      "retrievedAt": "2026-10-28"
+    },
+    "側柏": {
+      "leafShape": "鱗片狀葉",
+      "description": "教育部平台登錄樹木。葉形：鱗片狀葉；葉序：對生；果實：毬果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212349",
+      "retrievedAt": "2026-10-28"
+    },
+    "蘭嶼羅漢松": {
+      "leafShape": "線形、披針形",
+      "description": "教育部平台登錄樹木。葉形：線形、披針形；葉序：互生；果實：種子核果狀。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212355",
+      "retrievedAt": "2026-10-28"
+    },
+    "龍柏": {
+      "leafShape": "鱗片狀、刺狀",
+      "description": "教育部平台登錄樹木。葉形：鱗片狀、刺狀；葉序：輪生；果實：毬果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212358",
+      "retrievedAt": "2026-10-28"
+    },
+    "桂葉黃梅/鼠眼木": {
+      "leafShape": "長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：長橢圓形；葉序：互生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212360",
+      "retrievedAt": "2026-10-28"
+    },
+    "細葉變葉木": {
+      "leafShape": "細長形",
+      "description": "教育部平台登錄樹木。葉形：細長形；葉序：互生；果實：蒴果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212361",
+      "retrievedAt": "2026-10-28"
+    },
+    "象腳王蘭": {
+      "leafShape": "窄披針形",
+      "description": "教育部平台登錄樹木。葉形：窄披針形；葉序：互生；果實：蒴果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212365",
+      "retrievedAt": "2026-10-28"
+    },
+    "可可椰子": {
+      "leafShape": "長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：長橢圓形；葉序：互生；果實：堅果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212369",
+      "retrievedAt": "2026-10-28"
+    },
+    "樟樹": {
+      "leafShape": "橢圓形",
+      "description": "教育部平台登錄樹木。葉形：橢圓形；葉序：互生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212372",
+      "retrievedAt": "2026-10-28"
+    },
+    "羅比親王海棗": {
+      "leafShape": "長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：長橢圓形；葉序：互生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212374",
+      "retrievedAt": "2026-10-28"
+    },
+    "小葉南洋杉": {
+      "leafShape": "針形、鑿形",
+      "description": "教育部平台登錄樹木。葉形：針形、鑿形；葉序：互生；果實：毬果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212376",
+      "retrievedAt": "2026-10-28"
+    },
+    "白玉蘭/玉蘭花": {
+      "leafShape": "長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：長橢圓形；葉序：互生；果實：蓇葖果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212379",
+      "retrievedAt": "2026-10-28"
+    },
+    "光蠟樹/白蠟樹/白雞油": {
+      "leafShape": "卵形",
+      "description": "教育部平台登錄樹木。葉形：卵形；葉序：對生；果實：翅果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212380",
+      "retrievedAt": "2026-10-28"
+    },
+    "茄冬/重陽木": {
+      "leafShape": "卵形",
+      "description": "教育部平台登錄樹木。葉形：卵形；葉序：互生；果實：漿果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212391",
+      "retrievedAt": "2026-10-28"
+    },
+    "水黃皮": {
+      "leafShape": "橢圓形",
+      "description": "教育部平台登錄樹木。葉形：橢圓形；葉序：互生；果實：莢果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212396",
+      "retrievedAt": "2026-10-28"
+    },
+    "臺灣五葉松": {
+      "leafShape": "針形",
+      "description": "教育部平台登錄樹木。葉形：針形；葉序：互生；果實：毬果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212403",
+      "retrievedAt": "2026-10-28"
+    },
+    "臺灣肖楠": {
+      "leafShape": "鱗片狀",
+      "description": "教育部平台登錄樹木。葉形：鱗片狀；葉序：對生；果實：毬果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212406",
+      "retrievedAt": "2026-10-28"
+    },
+    "印度紫檀": {
+      "leafShape": "卵形、 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、 長橢圓形；葉序：互生；果實：莢果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212407",
+      "retrievedAt": "2026-10-28"
+    },
+    "火筒樹": {
+      "leafShape": "卵形、 橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、 橢圓形；葉序：互生；果實：漿果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212408",
+      "retrievedAt": "2026-10-28"
+    },
+    "黃金風鈴木": {
+      "leafShape": "倒卵形, 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：倒卵形, 長橢圓形；葉序：對生；果實：蒴果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212414",
+      "retrievedAt": "2026-10-28"
+    },
+    "鳳凰木": {
+      "leafShape": "長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：長橢圓形；葉序：互生；果實：莢果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212420",
+      "retrievedAt": "2026-10-28"
+    },
+    "波羅蜜": {
+      "leafShape": "倒卵形、橢圓形",
+      "description": "教育部平台登錄樹木。葉形：倒卵形、橢圓形；葉序：互生；果實：聚合果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212424",
+      "retrievedAt": "2026-10-28"
+    },
+    "人心果": {
+      "leafShape": "倒披針形、橢圓形",
+      "description": "教育部平台登錄樹木。葉形：倒披針形、橢圓形；葉序：互生；果實：漿果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212432",
+      "retrievedAt": "2026-10-28"
+    },
+    "瓊崖海棠/胡桐": {
+      "leafShape": "倒卵形、長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：倒卵形、長橢圓形；葉序：對生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212435",
+      "retrievedAt": "2026-10-28"
+    },
+    "阿勒勃/波斯皂莢": {
+      "leafShape": "卵形、 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、 長橢圓形；葉序：互生；果實：莢果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212450",
+      "retrievedAt": "2026-10-28"
+    },
+    "大葉桃花心木": {
+      "leafShape": "披針形, 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：披針形, 長橢圓形；葉序：互生；果實：蒴果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212453",
+      "retrievedAt": "2026-10-28"
+    },
+    "蘭嶼肉桂": {
+      "leafShape": "卵形, 橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形, 橢圓形；葉序：互生，近對生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212459",
+      "retrievedAt": "2026-10-28"
+    },
+    "鐵刀木": {
+      "leafShape": "長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：長橢圓形；葉序：互生；果實：莢果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212464",
+      "retrievedAt": "2026-10-28"
+    },
+    "楓香": {
+      "leafShape": "三裂葉",
+      "description": "教育部平台登錄樹木。葉形：三裂葉；葉序：互生；果實：聚合果，蒴果聚合為球狀。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212487",
+      "retrievedAt": "2026-10-28"
+    },
+    "小葉欖仁": {
+      "leafShape": "倒卵形",
+      "description": "教育部平台登錄樹木。葉形：倒卵形；葉序：互生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212502",
+      "retrievedAt": "2026-10-28"
+    },
+    "臺灣欒樹": {
+      "leafShape": "卵形, 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形, 長橢圓形；葉序：互生；果實：蒴果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212519",
+      "retrievedAt": "2026-10-28"
+    },
+    "大葉山欖": {
+      "leafShape": "卵形、長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、長橢圓形；葉序：互生；果實：漿果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212525",
+      "retrievedAt": "2026-10-28"
+    },
+    "麵包樹": {
+      "leafShape": "卵形、橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、橢圓形；葉序：互生；果實：聚合果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212544",
+      "retrievedAt": "2026-10-28"
+    },
+    "臭娘子": {
+      "leafShape": "闊卵形、橢圓形",
+      "description": "教育部平台登錄樹木。葉形：闊卵形、橢圓形；葉序：對生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212564",
+      "retrievedAt": "2026-10-28"
+    },
+    "臭辣樹/賊仔樹": {
+      "leafShape": "卵形",
+      "description": "教育部平台登錄樹木。葉形：卵形；葉序：對生；果實：蓇葖果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212571",
+      "retrievedAt": "2026-10-28"
+    },
+    "陰香/印尼肉桂/假肉桂": {
+      "leafShape": "披針形, 橢圓形",
+      "description": "教育部平台登錄樹木。葉形：披針形, 橢圓形；葉序：互生, 近對生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212574",
+      "retrievedAt": "2026-10-28"
+    },
+    "梅花": {
+      "leafShape": "卵形, 橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形, 橢圓形；葉序：互生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212617",
+      "retrievedAt": "2026-10-28"
+    },
+    "魚木": {
+      "leafShape": "卵形、長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、長橢圓形；葉序：互生；果實：漿果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212677",
+      "retrievedAt": "2026-10-28"
+    },
+    "食茱萸/刺楤/紅刺楤": {
+      "leafShape": "披針狀長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：披針狀長橢圓形；葉序：互生；果實：蓇葖果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212694",
+      "retrievedAt": "2026-10-28"
+    },
+    "蒲桃/香果": {
+      "leafShape": "披針形, 橢圓形, 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：披針形, 橢圓形, 長橢圓形；葉序：對生；果實：漿果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212710",
+      "retrievedAt": "2026-10-28"
+    },
+    "大葉合歡": {
+      "leafShape": "橢圓形、 長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：橢圓形、 長橢圓形；葉序：互生；果實：莢果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212727",
+      "retrievedAt": "2026-10-28"
+    },
+    "菲律賓饅頭果": {
+      "leafShape": "披針形、長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：披針形、長橢圓形；葉序：互生；果實：蒴果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212733",
+      "retrievedAt": "2026-10-28"
+    },
+    "咖哩葉/可因氏月橘": {
+      "leafShape": "闊卵形",
+      "description": "教育部平台登錄樹木。葉形：闊卵形；葉序：尚未提供；果實：柑果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=212751",
+      "retrievedAt": "2026-10-28"
+    },
+    "石栗": {
+      "leafShape": "卵形、長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：卵形、長橢圓形；葉序：互生；果實：核果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=841535",
+      "retrievedAt": "2026-10-28"
+    },
+    "孔雀豆": {
+      "leafShape": "小葉橢圓形、長橢圓形",
+      "description": "教育部平台登錄樹木。葉形：小葉橢圓形、長橢圓形；葉序：葉互生，羽片對生，小葉互生；果實：莢果。3D 樹冠為示意，位置依平台經緯度近似對齊。",
+      "sourceUrl": "https://edutreemap.moe.edu.tw/trees/#/Map?campusCode=104721&no=841543",
+      "retrievedAt": "2026-10-28"
+    }
+  }
+}
