@@ -8,7 +8,8 @@ function dependencies(){return modules??=Promise.all([
  import(BASE+'aerial-coordinates.js'),
  import(BASE+'tree/station-editor.js?v=4'),
  import(BASE+'tree/boundary-editor.js?v=3'),
- import(BASE+'tree/layer-data.js?v=fast-map-1')
+ import(BASE+'tree/layer-data.js?v=fast-map-1'),
+ import(BASE+'map-object-state.js')
 ]).catch(error=>{modules=null;throw error;});}
 const NS='http://www.w3.org/2000/svg';
 const layerVisibility={base:true,crowns:true,mask:true,points:true,family:true,stations:true};
@@ -49,8 +50,9 @@ export function mountMasterMap(root,{rows,onSelect,transparency=0,selectedId=nul
   }
   if(flags.stations&&s.visibility.showStations){
    const boxes=stations.stationBoxes(s.stationState,renderApi.W,renderApi.H);
-   for(const box of boxes.values()){
-    const group=node('g',{'pointer-events':'none'}),x=box.x-view.x,y=box.y-view.y;
+   for(const [id,box] of boxes){
+    const shift=api[8].objectOffset(s.objectState,'station:'+id);
+    const group=node('g',{'pointer-events':'none'}),x=box.x-view.x+shift.dx,y=box.y-view.y+shift.dy;
     group.append(node('rect',{x:x-box.width/2,y:y-box.height/2,width:box.width,height:box.height,rx:8,fill:'#fffdf1',stroke:'#7a9583','stroke-width':2}));
     box.lines.forEach((line,i)=>group.append(node('text',{x,y:y+(i-(box.lines.length-1)/2)*box.style.fontSize*1.15+box.style.fontSize*.35,'text-anchor':'middle','font-size':box.style.fontSize,fill:'#24483c'},line)));svg.prepend(group);
    }
